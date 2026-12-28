@@ -1,0 +1,10 @@
+{
+  "assets": [
+    {
+      "file": "li_pointmlp_model.pth",
+      "run": "li_pointmlp",
+      "sha256": "af04df13225ab4a1d28ba6d0788e9c3ecda63a556276a1d3766c380721308f2e",
+      "mb": 5.9
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "model": "li_pointmlp",
+  "group": "LIDAR",
+  "stage": "S-train",
+  "metric": "balanced_acc_4cls",
+  "value": 0.8905339851804731,
+  "baseline": 0.25,
+  "criteria": {
+    "loss_drop": 0.8,
+    "metric_min": 0.35
+  },
+  "status": "ok",
+  "reason": "",
+  "start": "2026-12-28 16:37:20",
+  "extra": {
+    "params": 1465172,
+    "n_train": 10714,
+    "n_test": 2765,
+    "frames": 3000,
+    "data": "KITTI Object",
+    "light_reimplementation": true,
+    "seed": 777,
+    "class_counts": [
+      8685,
+      1539,
+      508,
+      2747
+    ],
+    "confusion": [
+      [
+        1734,
+        2,
+        0,
+        28
+      ],
+      [
+        4,
+        300,
+        7,
+        18
+      ],
+      [
+        1,
+        8,
+        100,
+        14
+      ],
+      [
+        63,
+        9,
+        8,
+        469
+      ]
+    ],
+    "train_min": 14.7,
+    "peak_vram_gb": 2.39,
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU"
+  },
+  "first10_loss": 0.6083145980040232,
+  "last10_loss": 0.38053812046845753,
+  "steps": 6000,
+  "gpu_h": 0.244,
+  "end": "2026-12-28 16:52:00"
+}
