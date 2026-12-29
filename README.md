@@ -10,7 +10,7 @@ Part of the Physical AI Spider Grid (PAI-SG) of the Statera Working Group. **S l
 
 | item | function (Taxonomy) | learning paradigm | evidence_level | S verdict (seed 777) | value (seed 777) | seeds passed |
 |---|---|---|---|---|---|---|
-| PointMLP | `perception.observed_attribute` | supervised | from_scratch, S budget | pass | 0.891 | 3 / 3 |
+| PointMLP | `perception.observed_attribute` | supervised | from_scratch, S budget | pass | 0.891 | 5 / 5 |
 
 ## Method
 
@@ -31,8 +31,10 @@ Value: class-balanced accuracy over 4 classes (chance 0.25; minimum 0.35).
 | 777 | `li_pointmlp` | 0.891 | 0.250 | 0.350 | 0.608 -> 0.381 | pass |
 | 778 | `li_pointmlp_s778` | 0.900 | 0.250 | 0.350 | 0.625 -> 0.379 | pass |
 | 779 | `li_pointmlp_s779` | 0.865 | 0.250 | 0.350 | 0.612 -> 0.382 | pass |
+| 780 | `li_pointmlp_s780` | 0.889 | 0.250 | 0.350 | 0.622 -> 0.381 | pass |
+| 781 | `li_pointmlp_s781` | 0.902 | 0.250 | 0.350 | 0.626 -> 0.380 | pass |
 
-All 3 finished seeds: mean 0.885, range 0.865 - 0.900 (failed runs included).
+All 5 finished seeds: mean 0.889, range 0.865 - 0.902 (failed runs included).
 
 ![training loss](curve.png)
 
